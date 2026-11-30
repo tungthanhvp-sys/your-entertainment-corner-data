@@ -246,5 +246,21 @@
     "explanation": "Nitrogen (Nitơ) là khí chiếm phần lớn thể tích bầu khí quyển Trái Đất.",
     "generated_at": "2026-11-16",
     "generation_mode": "gemini_no_web_grounding"
+  },
+  {
+    "id": "keyword_0017",
+    "category": "dia_ly",
+    "answer": "SONDOONG",
+    "letter_count": 8,
+    "difficulty": "medium",
+    "clues": [
+      "Nằm trong vườn quốc gia Phong Nha - Kẻ Bàng.",
+      "Được công nhận là hang động tự nhiên lớn nhất thế giới.",
+      "Được phát hiện bởi một người dân địa phương tên Hồ Khanh.",
+      "Là điểm đến du lịch mạo hiểm nổi tiếng tại Quảng Bình."
+    ],
+    "explanation": "Hang Sơn Đoòng là hang động lớn nhất thế giới, nằm tại tỉnh Quảng Bình, Việt Nam.",
+    "generated_at": "2026-11-30",
+    "generation_mode": "gemini_no_web_grounding"
   }
 ]
