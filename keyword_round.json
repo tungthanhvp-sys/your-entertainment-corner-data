@@ -262,5 +262,21 @@
     "explanation": "Hang Sơn Đoòng là hang động lớn nhất thế giới, nằm tại tỉnh Quảng Bình, Việt Nam.",
     "generated_at": "2026-11-30",
     "generation_mode": "gemini_no_web_grounding"
+  },
+  {
+    "id": "keyword_0018",
+    "category": "dia_ly",
+    "answer": "HIMALAYA",
+    "letter_count": 8,
+    "difficulty": "hard",
+    "clues": [
+      "Là dãy núi cao nhất thế giới",
+      "Nằm ở châu Á",
+      "Nơi có đỉnh Everest",
+      "Ngăn cách tiểu lục địa Ấn Độ với cao nguyên Tây Tạng"
+    ],
+    "explanation": "Himalaya là dãy núi hùng vĩ nhất thế giới với nhiều đỉnh núi cao trên 8000 mét.",
+    "generated_at": "2026-12-07",
+    "generation_mode": "gemini_no_web_grounding"
   }
 ]

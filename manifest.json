@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "data_version": 13,
-  "updated_at": "2026-11-30",
+  "data_version": 14,
+  "updated_at": "2026-12-07",
   "minimum_app_version": "0.16.4",
   "packs": [
     {
@@ -28,7 +28,7 @@
     {
       "id": "keyword_round",
       "file": "keyword_round.json",
-      "version": 11,
+      "version": 12,
       "priority": 1,
       "enabled": true
     }
